@@ -27,6 +27,7 @@ const COIN_INFO: Record<string, CryptoCoinInfo> = {
   avax: { label: "Avalanche", network: "C-Chain" },
   dash: { label: "Dash", network: null },
   zec: { label: "Zcash", network: null },
+  xno: { label: "Nano", network: null },
   shib: { label: "Shiba Inu", network: "ERC-20" },
   usdttrc20: { label: "Tether", network: "TRC-20" },
   usdterc20: { label: "Tether", network: "ERC-20" },
